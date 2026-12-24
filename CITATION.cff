@@ -3,6 +3,8 @@ message: "If you use this software, please cite it as below."
 type: software
 title: "WindGuard: wind turbine monitoring from SCADA data"
 version: "3.0.0"
+license: MIT
+repository-code: "https://github.com/jeewamax/windguard"
 date-released: "2026-12-24"
 authors:
   - given-names: "Jeewananda Vijayanath"

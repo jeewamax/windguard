@@ -107,3 +107,8 @@ The temperature part was tested on one wind farm with five turbines. It gave no 
 The sensor check can take real heat for a sensor fault (1 to 2% of simulated cases), so always check on site. It misses two exchanged sensors.
 Monthly data find large losses only. Do not use WindGuard for safety decisions.
 The files in `app/data/fleet` are made from the Fuhrländer data (EPL 2.0) by hourly averaging; `alarms.csv` keeps the longest record of each text per hour and leaves out empty and "System OK" records. The Danish data are not included.
+
+## Licence
+
+The code is under the MIT licence (file `LICENSE`). The files in `app/data/fleet` are not: they are made from the Fuhrländer data and stay under the Eclipse Public License 2.0 (`app/data/fleet/LICENSE-farm-data.md`).
+The code and the paper were made with the help of Claude (Anthropic).

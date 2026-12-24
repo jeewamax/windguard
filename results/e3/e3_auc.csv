@@ -1,0 +1,103 @@
+event,horizon,score,seed,auc,n,pos
+20% rule event,1,Low wind speed,0,0.7474231589797226,5060,218
+20% rule event,1,Output below curve now,0,0.5997948000864,5060,218
+20% rule event,1,Network probability,0,0.7966881908681301,5060,218
+20% rule event,1,Network probability,1,0.7636828363440689,5060,218
+20% rule event,1,Network probability,2,0.7871197738443058,5060,218
+20% rule event,1,Network probability,3,0.763671467927803,5060,218
+20% rule event,1,Network probability,4,0.7813417762771468,5060,218
+20% rule event,1,AEWI (attention entropy),0,0.3459683806448923,5060,218
+20% rule event,1,AEWI (attention entropy),1,0.3722460011595785,5060,218
+20% rule event,1,AEWI (attention entropy),2,0.3726585799332295,5060,218
+20% rule event,1,AEWI (attention entropy),3,0.3951306231028956,5060,218
+20% rule event,1,AEWI (attention entropy),4,0.776489357267639,5060,218
+20% rule event,1,Gradient boosting,0,0.7119025423568244,5060,218
+20% rule event,1,Gradient boosting,1,0.7115051214715279,5060,218
+20% rule event,1,Gradient boosting,2,0.7231013797467873,5060,218
+20% rule event,1,Gradient boosting,3,0.7188529078514072,5060,218
+20% rule event,1,Gradient boosting,4,0.7116571740390846,5060,218
+20% rule event,3,Low wind speed,0,0.7006167528947369,5060,501
+20% rule event,3,Output below curve now,0,0.6080731714898783,5060,501
+20% rule event,3,Network probability,0,0.782220380471783,5060,501
+20% rule event,3,Network probability,1,0.7609562625133589,5060,501
+20% rule event,3,Network probability,2,0.7637521622690131,5060,501
+20% rule event,3,Network probability,3,0.7464290545909716,5060,501
+20% rule event,3,Network probability,4,0.7619328134693543,5060,501
+20% rule event,3,AEWI (attention entropy),0,0.3444932902346218,5060,501
+20% rule event,3,AEWI (attention entropy),1,0.36614224939023027,5060,501
+20% rule event,3,AEWI (attention entropy),2,0.3726155935551577,5060,501
+20% rule event,3,AEWI (attention entropy),3,0.41055244194655216,5060,501
+20% rule event,3,AEWI (attention entropy),4,0.7549969155788007,5060,501
+20% rule event,3,Gradient boosting,0,0.6733308990704705,5060,501
+20% rule event,3,Gradient boosting,1,0.6779671628447428,5060,501
+20% rule event,3,Gradient boosting,2,0.693460195205115,5060,501
+20% rule event,3,Gradient boosting,3,0.6880128753241489,5060,501
+20% rule event,3,Gradient boosting,4,0.6719957759409892,5060,501
+20% rule event,6,Low wind speed,0,0.6773308678023254,5060,854
+20% rule event,6,Output below curve now,0,0.6055246436171813,5060,854
+20% rule event,6,Network probability,0,0.7492303567670141,5060,854
+20% rule event,6,Network probability,1,0.7428097031006224,5060,854
+20% rule event,6,Network probability,2,0.7361884605576287,5060,854
+20% rule event,6,Network probability,3,0.7246358775965193,5060,854
+20% rule event,6,Network probability,4,0.7241142908368885,5060,854
+20% rule event,6,AEWI (attention entropy),0,0.3542934093260325,5060,854
+20% rule event,6,AEWI (attention entropy),1,0.3754382052626949,5060,854
+20% rule event,6,AEWI (attention entropy),2,0.36460111628197034,5060,854
+20% rule event,6,AEWI (attention entropy),3,0.4009064501364728,5060,854
+20% rule event,6,AEWI (attention entropy),4,0.737881564309267,5060,854
+20% rule event,6,Gradient boosting,0,0.653207306167948,5060,854
+20% rule event,6,Gradient boosting,1,0.6551282822242341,5060,854
+20% rule event,6,Gradient boosting,2,0.668007173871162,5060,854
+20% rule event,6,Gradient boosting,3,0.6642068429064758,5060,854
+20% rule event,6,Gradient boosting,4,0.6515814365782794,5060,854
+Turbine stop,1,Low wind speed,0,0.5938395289568503,7616,30
+Turbine stop,1,Output below curve now,0,0.8148211617892609,7616,30
+Turbine stop,1,Network probability,0,0.8845922313032779,7616,30
+Turbine stop,1,Network probability,1,0.8789348800421829,7616,30
+Turbine stop,1,Network probability,2,0.8814570700413042,7616,30
+Turbine stop,1,Network probability,3,0.9000219702961596,7616,30
+Turbine stop,1,Network probability,4,0.8889401529132613,7616,30
+Turbine stop,1,AEWI (attention entropy),0,0.1456718516565603,7616,30
+Turbine stop,1,AEWI (attention entropy),1,0.3089770630108094,7616,30
+Turbine stop,1,AEWI (attention entropy),2,0.28786360840144126,7616,30
+Turbine stop,1,AEWI (attention entropy),3,0.15476316020739958,7616,30
+Turbine stop,1,AEWI (attention entropy),4,0.8636215836189473,7616,30
+Turbine stop,1,Gradient boosting,0,0.9098163283241057,7616,30
+Turbine stop,1,Gradient boosting,1,0.9089155461815626,7616,30
+Turbine stop,1,Gradient boosting,2,0.9044028473503823,7616,30
+Turbine stop,1,Gradient boosting,3,0.907812637314351,7616,30
+Turbine stop,1,Gradient boosting,4,0.907926882854381,7616,30
+Turbine stop,3,Low wind speed,0,0.5660883103272799,7616,79
+Turbine stop,3,Output below curve now,0,0.793671054023778,7616,79
+Turbine stop,3,Network probability,0,0.8889386201070499,7616,79
+Turbine stop,3,Network probability,1,0.8805370299770079,7616,79
+Turbine stop,3,Network probability,2,0.8863631401541424,7616,79
+Turbine stop,3,Network probability,3,0.8974443378908775,7616,79
+Turbine stop,3,Network probability,4,0.886973630511418,7616,79
+Turbine stop,3,AEWI (attention entropy),0,0.1519037726120758,7616,79
+Turbine stop,3,AEWI (attention entropy),1,0.34589275187555735,7616,79
+Turbine stop,3,AEWI (attention entropy),2,0.29780676930518307,7616,79
+Turbine stop,3,AEWI (attention entropy),3,0.14034224408529733,7616,79
+Turbine stop,3,AEWI (attention entropy),4,0.8817462543435506,7616,79
+Turbine stop,3,Gradient boosting,0,0.8981194881621973,7616,79
+Turbine stop,3,Gradient boosting,1,0.9010115497721788,7616,79
+Turbine stop,3,Gradient boosting,2,0.8967775850109921,7616,79
+Turbine stop,3,Gradient boosting,3,0.8947420573273119,7616,79
+Turbine stop,3,Gradient boosting,4,0.8990448806982599,7616,79
+Turbine stop,6,Low wind speed,0,0.5689464376033212,7616,158
+Turbine stop,6,Output below curve now,0,0.7845143775607537,7616,158
+Turbine stop,6,Network probability,0,0.8958106323682664,7616,158
+Turbine stop,6,Network probability,1,0.8865868271603683,7616,158
+Turbine stop,6,Network probability,2,0.8961254756594736,7616,158
+Turbine stop,6,Network probability,3,0.9030062018187929,7616,158
+Turbine stop,6,Network probability,4,0.8933568065555295,7616,158
+Turbine stop,6,AEWI (attention entropy),0,0.15947237016745253,7616,158
+Turbine stop,6,AEWI (attention entropy),1,0.36647462074537246,7616,158
+Turbine stop,6,AEWI (attention entropy),2,0.2831765057316754,7616,158
+Turbine stop,6,AEWI (attention entropy),3,0.1607084058915581,7616,158
+Turbine stop,6,AEWI (attention entropy),4,0.8859321058688148,7616,158
+Turbine stop,6,Gradient boosting,0,0.9028407181482122,7616,158
+Turbine stop,6,Gradient boosting,1,0.9042587859099566,7616,158
+Turbine stop,6,Gradient boosting,2,0.9034746479016671,7616,158
+Turbine stop,6,Gradient boosting,3,0.9004221106551117,7616,158
+Turbine stop,6,Gradient boosting,4,0.9039643098397439,7616,158

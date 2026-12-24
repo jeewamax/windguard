@@ -1,0 +1,5 @@
+method,rule,limit,flagged_2025,flagged_2026,found_10,found_20,found_30,found_50
+Neighbours,fixed 0.80,0.8,0.1647,0.1766,0.1719,0.6984,0.985,1.0
+Neighbours,10% of turbines in 2025,0.7165,0.1003,0.1115,0.0525,0.2344,0.8155,1.0
+Own past,fixed 0.80,0.8,0.8403,0.5881,0.7519,0.9644,0.9972,1.0
+Own past,10% of turbines in 2025,0.5617,0.1003,0.0752,0.0346,0.1606,0.5304,0.9962

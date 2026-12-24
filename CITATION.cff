@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "WindGuard: wind turbine monitoring from SCADA data"
+version: "3.0.0"
+date-released: "2026-12-24"
+authors:
+  - given-names: "Jeewananda Vijayanath"
+    family-names: "Withanage"
+    affiliation: "School of Energy, Power and Mechanical Engineering, North China Electric Power University, Beijing, China"
+    orcid: "https://orcid.org/0009-0003-4303-1763"
+abstract: "Finds overheating parts, mixed-up sensor channels, stops and power loss by comparing each wind turbine with its neighbours. Includes a web app, a team server and the code of the paper."
+keywords: [wind turbine, SCADA, condition monitoring, sensor fault, data quality]

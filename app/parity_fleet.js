@@ -1,0 +1,8 @@
+const fs=require("fs"),FG=require("./fleet.js"),I=[80,81,82,83,84];let t=Date.now();
+const files=I.map(k=>({name:""+k,table:FG.table(fs.readFileSync(`data/fleet/turbine_${k}.csv`,"utf8"))})),map=FG.guess(files[0].table.head);console.log("map",JSON.stringify(map));
+const F=FG.build(files,map);console.log("build",Date.now()-t,F.days,F.rated,new Date(F.t0).toISOString());t=Date.now();const D=s=>Math.round((Date.parse(s)-F.t0)/864e5),iso=q=>new Date(F.t0+q*864e5).toISOString().slice(0,10);
+const A=FG.analyse(F,D("2013-01-01"));console.log("analyse ms",Date.now()-t);
+A.W.forEach(w=>console.log(w.id,"bad days",w.badDay.map((b,i)=>b?iso(i):0).filter(Boolean).join(" ")));
+const g=F.comps.indexOf("GbxB150"),md=a=>{a=a.filter(Number.isFinite).sort((x,y)=>x-y);return a[a.length>>1]};console.log("B150 level",A.W.map(w=>md([...w.level[g]]).toFixed(2)).join(" "),"perf cal",A.W.map(w=>[w.mu,w.sd,w.h,iso(w.calEnd)].map(x=>x?.toFixed?x.toFixed(3):x).join("/")).join(" "));
+for(const d of["2014-02-10","2014-05-20","2014-06-02","2014-06-20","2014-08-01","2014-08-30","2014-11-20"]){console.log("==",d);A.W.forEach((w,k)=>{const s=FG.status(A,k,D(d));if(s.length)console.log(" ",w.id,s.map(o=>o.type+" since "+iso(o.since)+(o.hot?" "+o.hot.slice(0,3).map(h=>F.comps[h.c]+"+"+h.v.toFixed(1)+h.kind[0]).join(","):"")+(o.v?" "+(100*o.v).toFixed(1)+"%":"")+(o.hours?" "+o.hours+"h":"")+(o.n?" "+o.n+"/"+o.of:"")).join(" | "))})}
+let c={};for(let q=D("2014-03-15");q<F.days;q++)A.W.forEach((w,k)=>FG.status(A,k,q).forEach(o=>{const z=w.id+" "+o.type;c[z]=(c[z]||0)+1}));console.log("days with each notice from 2014-03-15 of",F.days-D("2014-03-15"),JSON.stringify(c));
